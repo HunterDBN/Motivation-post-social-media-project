@@ -1,0 +1,40 @@
+{
+ "posts": [
+  {
+   "theme": "discipline",
+   "quotes": [
+    "We are what we repeatedly do. Excellence, then, is not an act, but a habit.||Will Durant, on Aristotle",
+    "Habits form faster when the action is tied to something you already do daily.",
+    "Make the good choice the easy one: put it where you will see it.",
+    "Tiny and consistent beats big and rare."
+   ],
+   "caption": "Small habits, repeated. 🌱\n\nWill Durant, The Story of Philosophy (1926), summarizing Aristotle; often misquoted as Aristotle's own words. General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "acceptance",
+   "quotes": [
+    "It is not death a man should fear, but never beginning to live.||Marcus Aurelius"
+   ],
+   "caption": "Begin living now. 🌊\n\nMarcus Aurelius, Meditations 12.1 (translations vary)."
+  },
+  {
+   "theme": "self-compassion",
+   "quotes": [
+    "Be kind, for everyone you meet is fighting a hard battle.||Often attributed to Ian Maclaren",
+    "Talk to yourself the way you would talk to a close friend.",
+    "Self-criticism rarely motivates. Self-compassion helps you try again.",
+    "You are allowed to be a work in progress."
+   ],
+   "caption": "Be gentle with you too. 🪷\n\nQuote often attributed to Ian Maclaren (John Watson), c. 1897. General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "simplicity",
+   "quotes": [
+    "He who conquers himself is the greatest victor.||Dhammapada"
+   ],
+   "caption": "Start with yourself. 🍃\n\nDhammapada, verse 103 (translations vary)."
+  }
+ ]
+}
