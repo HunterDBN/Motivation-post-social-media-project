@@ -1,0 +1,40 @@
+{
+ "posts": [
+  {
+   "theme": "patience",
+   "quotes": [
+    "He who is contented is rich.||Lao Tzu",
+    "Feeling anxious about waiting is normal. Name the feeling and it softens.",
+    "Progress you cannot see yet is still progress.",
+    "Breathe out slowly. Longer exhales calm the body."
+   ],
+   "caption": "Trust the pace. 🌿\n\nLao Tzu, Tao Te Ching ch. 33 (translations vary). General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "perspective",
+   "quotes": [
+    "Do not wish for things to happen as you want; wish for them to happen as they do.||Epictetus"
+   ],
+   "caption": "Wish for what is. 🌊\n\nEpictetus, Enchiridion 8 (paraphrase; translations vary) (translations vary)."
+  },
+  {
+   "theme": "courage",
+   "quotes": [
+    "It is a rough road that leads to the heights of greatness.||Seneca",
+    "Avoiding what scares you makes it grow. Small steps toward it shrink it.",
+    "Ask: what is the next smallest brave action?",
+    "Courage is built, not found."
+   ],
+   "caption": "One small brave step. 🔥\n\nSeneca, Letters to Lucilius 31 (translations vary). General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "peace",
+   "quotes": [
+    "The wise shape themselves, as fletchers straighten arrows.||Dhammapada"
+   ],
+   "caption": "Shape yourself. 🍃\n\nDhammapada, verse 80 (paraphrase; translations vary) (translations vary)."
+  }
+ ]
+}
