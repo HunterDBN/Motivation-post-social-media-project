@@ -1,0 +1,22 @@
+{
+ "posts": [
+  {"theme":"growth","quotes":[
+   "Begin at once to live, and count each day as a separate life.||Seneca",
+   "Discomfort is often the feeling of growing, not failing.",
+   "Treat a hard day like training: it is practice, not a verdict.",
+   "Rest, then return. Consistency beats intensity."],
+   "caption":"Live today. 💪\n\nSeneca, Letters 101 (translations vary). General psychology ideas, not medical advice."},
+  {"type":"single","theme":"self-knowledge","quotes":[
+   "To return to the root is to find stillness.||Lao Tzu"],
+   "caption":"Return to stillness. 🌿\n\nLao Tzu, Tao Te Ching ch. 16 (translations vary)."},
+  {"theme":"mindset","quotes":[
+   "Very little is needed to make a happy life.||Marcus Aurelius",
+   "Thoughts are not facts. Notice them before you believe them.",
+   "Replace \"I always fail\" with \"I am still learning.\"",
+   "Be kind to your inner voice. You hear it all day."],
+   "caption":"Need less. 🌅\n\nMarcus Aurelius, Meditations 7.67 (translations vary). General psychology ideas, not medical advice."},
+  {"type":"single","theme":"peace","quotes":[
+   "Hatred is never appeased by hatred; by non-hatred alone is it appeased.||Dhammapada"],
+   "caption":"Choose calm. 🍃\n\nDhammapada, verse 5 (translations vary)."}
+ ]
+}
