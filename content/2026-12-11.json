@@ -1,0 +1,22 @@
+{
+ "posts": [
+  {"theme":"endurance","quotes":[
+   "Dwell on the beauty of life. Watch the stars, and see yourself running with them.||Marcus Aurelius",
+   "Awe is a reset button. Look up for a minute.",
+   "A short walk outside can change how a hard day feels.",
+   "Perspective is a skill. Practice it daily."],
+   "caption":"Look up. 🌌\n\nMarcus Aurelius, Meditations 7.47 (translations vary). General psychology ideas, not medical advice."},
+  {"type":"single","theme":"stillness","quotes":[
+   "Muddy water, let stand, becomes clear.||Lao Tzu"],
+   "caption":"Let it settle. 🌿\n\nLao Tzu, Tao Te Ching ch. 15 (translations vary)."},
+  {"theme":"resilience","quotes":[
+   "Wealth consists not in having great possessions, but in having few wants.||Epictetus",
+   "Stress is not a sign you are failing. Breathe slowly.",
+   "Ask: what is one thing I can do right now?",
+   "You have handled hard days before. You can again."],
+   "caption":"Strength through struggle. 🌅\n\nEpictetus (attributed; wording varies) (translations vary). General psychology ideas, not medical advice."},
+  {"type":"single","theme":"discipline","quotes":[
+   "Like a solid rock, the mind of the wise stays steady in all weather.||Dhammapada"],
+   "caption":"Choose peace. 🍃\n\nDhammapada, verse 81 (paraphrased) (translations vary)."}
+ ]
+}
