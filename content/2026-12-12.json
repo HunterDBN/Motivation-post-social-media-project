@@ -1,0 +1,22 @@
+{
+ "posts": [
+  {"theme":"mind","quotes":[
+   "We are what we think. All that we are arises with our thoughts.||Dhammapada",
+   "A thought is just a thought. Notice it, then choose.",
+   "Sleep, food and movement shape your mood more than you think.",
+   "Be gentle with the person you are today."],
+   "caption":"Start with the mind. 🧠\n\nDhammapada, verse 1 (translations vary). General psychology ideas, not medical advice."},
+  {"type":"single","theme":"simplicity","quotes":[
+   "Accept the things to which fate binds you, and love the people fate brings you.||Marcus Aurelius"],
+   "caption":"Less, but better. 🌿\n\nMarcus Aurelius, Meditations 6.39 (translations vary)."},
+  {"theme":"freedom","quotes":[
+   "The willing, destiny guides. The unwilling, destiny drags.||Seneca",
+   "Write down one worry. It often shrinks on paper.",
+   "Do the next small thing. Momentum follows.",
+   "Progress counts, even when it is quiet."],
+   "caption":"Own your day. 🌅\n\nSeneca, Letters 107, quoting Cleanthes (translations vary). General psychology ideas, not medical advice."},
+  {"type":"single","theme":"growth","quotes":[
+   "A tree as big as a man's embrace springs from a tiny sprout.||Lao Tzu"],
+   "caption":"Start small. 🌱\n\nLao Tzu, Tao Te Ching ch. 64 (translations vary)."}
+ ]
+}
