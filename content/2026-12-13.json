@@ -1,0 +1,22 @@
+{
+ "posts": [
+  {"theme":"judgment","quotes":[
+   "It is not things that disturb us, but our judgments about things.||Epictetus",
+   "Say what you feel in one honest sentence. It loosens its grip.",
+   "You can feel anxious and still take one small step.",
+   "Rest is part of the work, not a reward for it."],
+   "caption":"Change the story. 💭\n\nEpictetus, Enchiridion 5 (translations vary). General psychology ideas, not medical advice."},
+  {"type":"single","theme":"anger","quotes":[
+   "Conquer anger with love, evil with good.||Dhammapada"],
+   "caption":"Respond, don't react. 🕊️\n\nDhammapada, verse 223 (translations vary)."},
+  {"theme":"imagination","quotes":[
+   "Knowing others is intelligence. Knowing yourself is true wisdom.||Lao Tzu",
+   "Ask: what is actually true right now, and what am I only predicting?",
+   "Slow your exhale. A longer out-breath tells the body it is safe.",
+   "Today is only today. Meet it as it is."],
+   "caption":"Come back to now. 🌊\n\nLao Tzu, Tao Te Ching ch. 33 (translations vary). General psychology ideas, not medical advice."},
+  {"type":"single","theme":"integrity","quotes":[
+   "If it is not right, do not do it. If it is not true, do not say it.||Marcus Aurelius"],
+   "caption":"Live it simply. 🌿\n\nMarcus Aurelius, Meditations 12.17 (translations vary)."}
+ ]
+}
