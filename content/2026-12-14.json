@@ -1,0 +1,22 @@
+{
+ "posts": [
+  {"theme":"imagination","quotes":[
+   "He suffers more than necessary, who suffers before it is necessary.||Seneca",
+   "Worry rehearses a future that has not happened. Notice it, name it.",
+   "Write the fear down. On paper it is smaller than in your head.",
+   "Do the next small thing. Action calms the mind faster than thinking."],
+   "caption":"Come back to what is real. 🌿\n\nSeneca, Letters to Lucilius 98 (translations vary). General psychology ideas, not medical advice."},
+  {"type":"single","theme":"health","quotes":[
+   "Better than a thousand empty words is one word that brings peace.||Dhammapada"],
+   "caption":"One calm word goes far. 🕊️\n\nDhammapada, verse 100 (translations vary)."},
+  {"theme":"control","quotes":[
+   "Be content with what you have; rejoice in the way things are.||Lao Tzu",
+   "List what you control today. Let the rest be weather.",
+   "Self-compassion beats self-criticism for lasting change.",
+   "Progress is rarely loud. It is usually one quiet repetition."],
+   "caption":"Spend your energy where it counts. 🌊\n\nLao Tzu, Tao Te Ching ch. 44 (Mitchell-style translation; varies). General psychology ideas, not medical advice."},
+  {"type":"single","theme":"time","quotes":[
+   "Loss is nothing else but change, and change is Nature's delight.||Marcus Aurelius"],
+   "caption":"Let it change. ⏳\n\nMarcus Aurelius, Meditations 9.35 (translations vary)."}
+ ]
+}
