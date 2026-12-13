@@ -1,0 +1,22 @@
+{
+ "posts": [
+  {"theme":"acceptance","quotes":[
+   "Do not ask that events happen as you wish. Wish that they happen as they do, and you will go on well.||Epictetus",
+   "Resisting what already happened is a second source of pain.",
+   "Say it plainly: this is what is here. Then ask what is possible next.",
+   "Acceptance is not approval. It is where change can start."],
+   "caption":"Start from what is real. 🌿\n\nEpictetus, Enchiridion 8 (translations vary). General psychology ideas, not medical advice."},
+  {"type":"single","theme":"control","quotes":[
+   "Some things are in our control, and others are not.||Epictetus"],
+   "caption":"Sort it, then act. 🧭\n\nEpictetus, Enchiridion 1 (translations vary)."},
+  {"theme":"stress","quotes":[
+   "If you are distressed by anything external, the pain is due to your estimate of it, not the thing itself.||Marcus Aurelius",
+   "Ask: what story am I telling about this? Is there a kinder, truer one?",
+   "Stress shrinks when a problem becomes a list of next steps.",
+   "Talk to yourself like someone you are responsible for helping."],
+   "caption":"Change the estimate, change the weight. ⚖️\n\nMarcus Aurelius, Meditations 8.47 (George Long-style translation; varies). General psychology ideas, not medical advice."},
+  {"type":"single","theme":"gentleness","quotes":[
+   "Water benefits all things and does not compete with them.||Lao Tzu"],
+   "caption":"Be like water. 💧\n\nLao Tzu, Tao Te Ching ch. 8 (translations vary)."}
+ ]
+}
