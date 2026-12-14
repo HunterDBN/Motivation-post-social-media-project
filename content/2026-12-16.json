@@ -1,0 +1,22 @@
+{
+ "posts": [
+  {"theme":"self-worth","quotes":[
+   "We love ourselves above all others, yet value their opinion of us more than our own.||Marcus Aurelius",
+   "Approval is a weather report, not a verdict.",
+   "Notice when you edit yourself to be liked. Ask who you are editing for.",
+   "Worth that comes from within does not need a daily refill."],
+   "caption":"Your opinion counts too. 🌿\n\nMarcus Aurelius, Meditations 12.4 (paraphrased from translations; wording varies). General psychology ideas, not medical advice."},
+  {"type":"single","theme":"simplicity","quotes":[
+   "In the pursuit of the Tao, every day something is dropped.||Lao Tzu"],
+   "caption":"Subtract, don't just add. 🍃\n\nLao Tzu, Tao Te Ching ch. 48 (translations vary)."},
+  {"theme":"focus","quotes":[
+   "To be everywhere is to be nowhere.||Seneca",
+   "Every open tab quietly drains a little attention.",
+   "Pick one thing for 25 minutes. Phone in another room.",
+   "Focus is trained like a muscle, in small daily reps."],
+   "caption":"One thing, fully. 🎯\n\nSeneca, Letters to Lucilius 2 (translations vary). General psychology ideas, not medical advice."},
+  {"type":"single","theme":"inner-strength","quotes":[
+   "Look within. Within is the fountain of good, and it will ever bubble up if you will ever dig.||Marcus Aurelius"],
+   "caption":"Keep digging. 💧\n\nMarcus Aurelius, Meditations 7.59 (George Long translation)."}
+ ]
+}
