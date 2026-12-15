@@ -1,0 +1,22 @@
+{
+ "posts": [
+  {"theme":"capacity","quotes":[
+   "Nothing happens to anyone that he is not fitted by nature to bear.||Marcus Aurelius",
+   "You have survived every hard day so far. That is real data.",
+   "Stress feels permanent while you are in it. Feelings rise, peak, and pass.",
+   "Break the heavy thing into one next step. Do only that."],
+   "caption":"You are more capable than this moment feels. 🌿\n\nMarcus Aurelius, Meditations 8.46 (George Long translation). General psychology ideas, not medical advice."},
+  {"type":"single","theme":"calm","quotes":[
+   "The best fighter is never angry.||Lao Tzu"],
+   "caption":"Calm is a strength. 🍃\n\nLao Tzu, Tao Te Ching ch. 68 (translations vary)."},
+  {"theme":"connection","quotes":[
+   "What injures the hive injures the bee.||Marcus Aurelius",
+   "Small kindness, repeated, builds trust faster than grand gestures.",
+   "Ask one real question today and listen to the whole answer.",
+   "Feeling understood is one of the calmest feelings there is."],
+   "caption":"Start with warmth. 💛\n\nMarcus Aurelius, Meditations 6.54 (translations vary). General psychology ideas, not medical advice."},
+  {"type":"single","theme":"effort","quotes":[
+   "Better than a hundred years lived idly is one day lived with strenuous effort.||Dhammapada"],
+   "caption":"One honest day of effort. 🔥\n\nDhammapada, verse 112 (translations vary)."}
+ ]
+}
