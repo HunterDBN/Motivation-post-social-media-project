@@ -1,0 +1,22 @@
+{
+ "posts": [
+  {"theme":"steadiness","quotes":[
+   "Be like the promontory against which the waves continually break; it stands firm and tames the fury of the water around it.||Marcus Aurelius",
+   "A longer exhale than inhale tells your body it is safe to settle.",
+   "Name the feeling out loud. Naming it often softens it.",
+   "Between what happens and what you do, there is a pause. Widen it."],
+   "caption":"Let the waves break. 🌊\n\nMarcus Aurelius, Meditations 4.49 (George Long translation, lightly edited). General psychology ideas, not medical advice."},
+  {"type":"single","theme":"patience","quotes":[
+   "No great thing is created suddenly.||Epictetus"],
+   "caption":"Slow is still building. 🌱\n\nEpictetus, Discourses 1.15 (translations vary)."},
+  {"theme":"self-care","quotes":[
+   "If one holds oneself dear, one should guard oneself well.||Dhammapada",
+   "Rest is a tool for the work, not a prize for finishing it.",
+   "Speak to yourself the way you would to someone you are responsible for helping.",
+   "Tie a new habit to one you already do. Small and attached sticks."],
+   "caption":"Protect your peace. 🕊️\n\nDhammapada, verse 157 (translations vary). General psychology ideas, not medical advice."},
+  {"type":"single","theme":"humility","quotes":[
+   "He who stands on tiptoe does not stand firm.||Lao Tzu"],
+   "caption":"Stand on your own feet. 🍃\n\nLao Tzu, Tao Te Ching ch. 24 (translations vary)."}
+ ]
+}
