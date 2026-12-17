@@ -1,0 +1,40 @@
+{
+ "posts": [
+  {
+   "theme": "character",
+   "quotes": [
+    "Character is destiny.||Heraclitus",
+    "You become what you repeat. Choose small things you can repeat.",
+    "Identity shifts through evidence. Cast one small vote today.",
+    "Judge yourself by the direction you are walking, not the day you had."
+   ],
+   "caption": "Who you are becoming. 🌿\n\nHeraclitus, Fragment 119 (translations vary). General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "gratitude",
+   "quotes": [
+    "Do not spoil what you have by desiring what you have not.||Epicurus"
+   ],
+   "caption": "Enough, for today. 🍃\n\nEpicurus, Vatican Sayings 35 (translations vary)."
+  },
+  {
+   "theme": "gratitude",
+   "quotes": [
+    "True happiness is to enjoy the present, without anxious dependence upon the future.||Seneca",
+    "Gratitude works best when it is specific. Name one exact thing.",
+    "The mind scans for threats by default. Feed it evidence of what is good.",
+    "Notice one thing that is okay right now. Stay with it for ten breaths."
+   ],
+   "caption": "Count what is here. ✨\n\nSeneca, On the Happy Life (Lodge translation; translations vary). General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "calm",
+   "quotes": [
+    "Nothing is enough for the man to whom enough is too little.||Epicurus"
+   ],
+   "caption": "Enough is a decision. 🌊\n\nEpicurus, Vatican Sayings 68 (translations vary)."
+  }
+ ]
+}
