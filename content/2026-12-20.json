@@ -1,0 +1,40 @@
+{
+ "posts": [
+  {
+   "theme": "self-knowledge",
+   "quotes": [
+    "He who knows himself is enlightened.||Lao Tzu",
+    "Naming a feeling out loud lowers its intensity. Try it: \"I notice I feel...\"",
+    "Patterns repeat until they are seen. Watch what you do when stressed.",
+    "Self-awareness is not self-criticism. Observe first, judge never."
+   ],
+   "caption": "Start with yourself. 🌿\n\nLao Tzu, Tao Te Ching ch. 33 (translations vary). General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "obstacles",
+   "quotes": [
+    "Let all you do be done as if it were the very last act of your life.||Marcus Aurelius"
+   ],
+   "caption": "Make today count. 🍃\n\nMarcus Aurelius, Meditations 2.5 (Long translation, paraphrased; translations vary)."
+  },
+  {
+   "theme": "calm",
+   "quotes": [
+    "Dig within. Within is the wellspring of good.||Marcus Aurelius",
+    "A slow exhale, longer than the inhale, tells your nervous system it is safe.",
+    "You cannot think your way to calm. Change your body first, then your thoughts.",
+    "Five quiet minutes a day is a retreat you can actually keep."
+   ],
+   "caption": "Look inward. ✨\n\nMarcus Aurelius, Meditations 7.59 (translations vary). General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "acceptance",
+   "quotes": [
+    "When you realize there is nothing lacking, the whole world belongs to you.||Lao Tzu"
+   ],
+   "caption": "Nothing lacking. 🌊\n\nLao Tzu, Tao Te Ching ch. 44 (Mitchell-style rendering; translations vary)."
+  }
+ ]
+}
