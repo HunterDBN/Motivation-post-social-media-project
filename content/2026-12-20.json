@@ -1,0 +1,40 @@
+{
+ "posts": [
+  {
+   "theme": "inner-refuge",
+   "quotes": [
+    "You can retire into yourself whenever you choose.||Marcus Aurelius",
+    "A calm place is built, not found. Build it with slow breaths and quiet minutes.",
+    "Naming a feeling out loud softens its grip. Try: I notice I feel...",
+    "Rest is not a reward for finishing. It is part of the work."
+   ],
+   "caption": "Your quiet room is always there. 🌿\n\nMarcus Aurelius, Meditations 4.3 (paraphrased from the translations; wording varies). General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "peace",
+   "quotes": [
+    "Nothing can bring you peace but yourself.||Ralph Waldo Emerson"
+   ],
+   "caption": "Peace is an inside job. 🍃\n\nEmerson, Self-Reliance (1841)."
+  },
+  {
+   "theme": "learning",
+   "quotes": [
+    "Learning without thought is labor lost; thought without learning is perilous.||Confucius",
+    "Reflection turns information into understanding. Pause after you learn something.",
+    "Writing a thought down in your own words makes it yours.",
+    "Try one small thing you learned this week. Practice beats plans."
+   ],
+   "caption": "Learn, then live it. ✨\n\nConfucius, Analects 2.15 (translations vary). General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "growth",
+   "quotes": [
+    "As long as you live, keep learning how to live.||Seneca"
+   ],
+   "caption": "Still learning. 🌊\n\nSeneca, Letters to Lucilius 76 (translations vary)."
+  }
+ ]
+}
