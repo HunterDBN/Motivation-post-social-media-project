@@ -1,0 +1,40 @@
+{
+ "posts": [
+  {
+   "theme": "patience",
+   "quotes": [
+    "Be patient toward all that is unsolved in your heart.||Rainer Maria Rilke",
+    "Not knowing yet is not failing. It is the middle of the process.",
+    "Sit with an open question for a day before you force an answer.",
+    "Small steady steps still count as moving forward."
+   ],
+   "caption": "You don't have to solve it today. 🌱\n\nRilke, Letters to a Young Poet, Letter 4 (translations vary). General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "change",
+   "quotes": [
+    "Things do not change; we change.||Henry David Thoreau"
+   ],
+   "caption": "Change starts inside. 🍂\n\nThoreau, Walden (1854), Conclusion."
+  },
+  {
+   "theme": "stillness",
+   "quotes": [
+    "All of humanity's problems stem from man's inability to sit quietly in a room alone.||Blaise Pascal",
+    "A few minutes of quiet lets your nervous system settle.",
+    "Try five minutes with no phone. Notice what comes up.",
+    "Boredom is often the doorway to a clearer mind."
+   ],
+   "caption": "Make room for quiet. 🕯️\n\nPascal, Pensées (traditional paraphrase of the original French). General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "resilience",
+   "quotes": [
+    "When we are no longer able to change a situation, we are challenged to change ourselves.||Viktor Frankl"
+   ],
+   "caption": "Your response is yours. 🌅\n\nViktor Frankl, Man's Search for Meaning."
+  }
+ ]
+}
