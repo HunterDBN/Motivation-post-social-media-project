@@ -1,0 +1,40 @@
+{
+ "posts": [
+  {
+   "theme": "thoughts",
+   "quotes": [
+    "Such as are your habitual thoughts, such will be the character of your mind.||Marcus Aurelius",
+    "Repeated thoughts become well-worn paths. You can walk a new one.",
+    "Catch one harsh thought today. Rewrite it as you would for a friend.",
+    "Mood often follows the stories we rehearse. Choose a kinder rehearsal."
+   ],
+   "caption": "Mind the stories you repeat. 🌿\n\nMarcus Aurelius, Meditations 5.16 (translations vary). General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "beginning",
+   "quotes": [
+    "Drop by drop, a water jar is filled. Do not belittle small good.||Dhammapada"
+   ],
+   "caption": "Small things add up. 💧\n\nDhammapada, v. 122 (translations vary)."
+  },
+  {
+   "theme": "calm response",
+   "quotes": [
+    "The best revenge is not to be like him who did the wrong.||Marcus Aurelius",
+    "Reacting fast feels strong, but a pause is where your choice lives.",
+    "Before you reply, take one slow breath. Longer out than in.",
+    "You can be firm and calm at the same time."
+   ],
+   "caption": "Respond, don't just react. 🕊️\n\nMarcus Aurelius, Meditations 6.6 (translations vary). General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "action",
+   "quotes": [
+    "Fire tests gold, misfortune tests brave men.||Seneca"
+   ],
+   "caption": "Hard times show you. 🔥 🌅\n\nSeneca, On Providence 5.10 (translations vary)."
+  }
+ ]
+}
