@@ -1,0 +1,40 @@
+{
+ "posts": [
+  {
+   "theme": "present moment",
+   "quotes": [
+    "Do every act of your life as though it were the very last act of your life.||Marcus Aurelius",
+    "Attention is a gift. Give one task your full focus for ten minutes.",
+    "Single-tasking calms the mind more than juggling ever will.",
+    "Be here for one small thing today."
+   ],
+   "caption": "One thing, fully. 🌿\n\nMarcus Aurelius, Meditations 2.5 (translations vary). General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "responsibility",
+   "quotes": [
+    "By oneself evil is done, by oneself one is purified.||Dhammapada"
+   ],
+   "caption": "The change starts with you. 🪷\n\nDhammapada, v. 165 (translations vary)."
+  },
+  {
+   "theme": "fear",
+   "quotes": [
+    "We are more often frightened than hurt; and we suffer more from imagination than from reality.||Seneca",
+    "Name the worry out loud. Naming a feeling softens its grip.",
+    "Ask: what is actually happening right now, in this room?",
+    "Most storms are rehearsed long before they arrive."
+   ],
+   "caption": "Meet the worry, then let it go. 🌊\n\nSeneca, Letters 13 (translations vary). General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "action",
+   "quotes": [
+    "The wise are modest in speech but excel in deeds.||Confucius"
+   ],
+   "caption": "Let your actions speak. 🌅\n\nConfucius, Analects 14.27 (translations vary)."
+  }
+ ]
+}
