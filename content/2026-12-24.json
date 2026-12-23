@@ -1,0 +1,40 @@
+{
+ "posts": [
+  {
+   "theme": "honesty",
+   "quotes": [
+    "To know what you know and what you do not know, that is true knowledge.||Confucius",
+    "Saying \"I don't know yet\" is a strength, not a flaw.",
+    "Curiosity lowers defensiveness. Ask one real question today.",
+    "Learning starts where pretending stops."
+   ],
+   "caption": "Make room to learn. 🌿\n\nConfucius, Analects 2.17 (translations vary). General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "enthusiasm",
+   "quotes": [
+    "Nothing great was ever achieved without enthusiasm.||Ralph Waldo Emerson"
+   ],
+   "caption": "Find what lights you up. 🌅\n\nEmerson, \"Circles\" (1841)."
+  },
+  {
+   "theme": "kind words",
+   "quotes": [
+    "Overcome anger by non-anger. Overcome evil by good.||Dhammapada",
+    "Calm words can change the temperature of a whole room.",
+    "Say one kind, true thing to someone today.",
+    "Gentle speech is a skill. Practice it daily."
+   ],
+   "caption": "Speak softly.  🪷\n\nDhammapada, v. 223 (translations vary). General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "truth",
+   "quotes": [
+    "Rather than love, than money, than fame, give me truth.||Henry David Thoreau"
+   ],
+   "caption": "Choose what is real. 🌊\n\nThoreau, Walden (1854)."
+  }
+ ]
+}
