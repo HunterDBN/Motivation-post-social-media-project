@@ -1,0 +1,40 @@
+{
+ "posts": [
+  {
+   "theme": "beginner's mind",
+   "quotes": [
+    "It is impossible to learn what you think you already know.||Epictetus",
+    "Being a beginner feels awkward. That feeling is the learning.",
+    "Try asking \"what am I missing?\" instead of \"who is right?\"",
+    "Stay curious. It keeps the door open."
+   ],
+   "caption": "Start as a beginner again. \ud83c\udf31\n\nEpictetus, Discourses 2.17 (translations vary). General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "mortality and urgency",
+   "quotes": [
+    "Do not act as if you had ten thousand years to live.||Marcus Aurelius"
+   ],
+   "caption": "Let it sharpen today. \u23f3\n\nMarcus Aurelius, Meditations 4.17 (translations vary)."
+  },
+  {
+   "theme": "enough",
+   "quotes": [
+    "If you live according to nature, you will never be poor.||Seneca",
+    "Comparing your daily life to someone's highlights rarely ends well.",
+    "Name three things that are already enough today. Be specific.",
+    "Enough is a decision before it is an amount."
+   ],
+   "caption": "You may already have enough. \ud83e\udeb7\n\nSeneca, Letters to Lucilius 16 (translations vary). General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "inner world",
+   "quotes": [
+    "Without going out of your door, you can know the world.||Lao Tzu"
+   ],
+   "caption": "Quiet is a way of seeing. \ud83c\udf0a\n\nLao Tzu, Tao Te Ching ch. 47 (translations vary)."
+  }
+ ]
+}
