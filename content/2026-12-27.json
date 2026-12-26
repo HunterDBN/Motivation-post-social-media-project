@@ -1,0 +1,40 @@
+{
+ "posts": [
+  {
+   "theme": "self-awareness",
+   "quotes": [
+    "Easy to see are the faults of others; hard to see are one's own.||Dhammapada",
+    "Notice what irritates you in others. It often points back to you.",
+    "Ask a trusted friend one honest question about yourself.",
+    "Seeing clearly is the first kindness."
+   ],
+   "caption": "Look inward first. \ud83e\ude9e\n\nDhammapada, verse 252 (translations vary). General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "rest and completion",
+   "quotes": [
+    "Retire when the work is done. This is the way of heaven.||Lao Tzu"
+   ],
+   "caption": "Finishing includes resting. \ud83c\udf19\n\nLao Tzu, Tao Te Ching ch. 9 (translations vary)."
+  },
+  {
+   "theme": "overwhelm",
+   "quotes": [
+    "Do not disturb yourself by picturing your life as a whole.||Marcus Aurelius",
+    "Overwhelm shrinks when you name the one next step.",
+    "Write everything down. A full mind is not a clear mind.",
+    "Just this hour. Just this task."
+   ],
+   "caption": "One hour at a time. \ud83c\udf3f\n\nMarcus Aurelius, Meditations 8.36 (translations vary). General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "present moment",
+   "quotes": [
+    "Life is short for those who forget the past, neglect the present, and fear the future.||Seneca"
+   ],
+   "caption": "Come back to today. \u2728\n\nSeneca, On the Shortness of Life 15 (translations vary)."
+  }
+ ]
+}
