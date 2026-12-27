@@ -1,0 +1,40 @@
+{
+ "posts": [
+  {
+   "theme": "taming the mind",
+   "quotes": [
+    "Good is the taming of the mind, so hard to hold, so quick to wander.||Dhammapada",
+    "A wandering mind is normal. Noticing it is the practice.",
+    "Each time you gently return, you strengthen focus.",
+    "No scolding needed. Just begin again."
+   ],
+   "caption": "Begin again, gently. 🌿\n\nDhammapada, verse 35 (translations vary). General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "three treasures",
+   "quotes": [
+    "I have three treasures: simplicity, patience, compassion.||Lao Tzu"
+   ],
+   "caption": "Keep these close. 🌙\n\nLao Tzu, Tao Te Ching ch. 67 (translations vary)."
+  },
+  {
+   "theme": "belonging",
+   "quotes": [
+    "We were born to work together, like feet, like hands, like eyelids.||Marcus Aurelius",
+    "Needing people is not weakness. It is how humans are built.",
+    "Ask for help with one small thing this week.",
+    "Offer help too. Both directions build trust."
+   ],
+   "caption": "You were not meant to carry it alone. 🤝\n\nMarcus Aurelius, Meditations 2.1 (translations vary). General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "joy",
+   "quotes": [
+    "True joy is a serious matter.||Seneca"
+   ],
+   "caption": "Joy takes practice. ✨\n\nSeneca, Letters to Lucilius 23 (translations vary)."
+  }
+ ]
+}
