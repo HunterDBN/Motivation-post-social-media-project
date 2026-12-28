@@ -1,0 +1,40 @@
+{
+ "posts": [
+  {
+   "theme": "no opinion",
+   "quotes": [
+    "You always have the option of having no opinion.||Marcus Aurelius",
+    "You do not have to react to every thought or event.",
+    "Pause. Ask what is in your control right now.",
+    "Then give your energy only to that."
+   ],
+   "caption": "Not every thing needs your reaction. 🌿\n\nMarcus Aurelius, Meditations 6.52 (Hays translation; others vary). General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "golden rule",
+   "quotes": [
+    "What you do not wish for yourself, do not do to others.||Confucius"
+   ],
+   "caption": "Simple, and hard. 🌙\n\nConfucius, Analects 15.24 (translations vary)."
+  },
+  {
+   "theme": "prevention",
+   "quotes": [
+    "Deal with it before it appears. Set things in order before there is confusion.||Lao Tzu",
+    "Small problems are easiest to fix while they are small.",
+    "Name the issue early, even if it feels awkward.",
+    "A short honest talk now beats a big one later."
+   ],
+   "caption": "Handle it while it is small. 🍃\n\nLao Tzu, Tao Te Ching ch. 64 (translations vary). General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "worthiness",
+   "quotes": [
+    "Do not worry about having no position. Worry about what will qualify you for one.||Confucius"
+   ],
+   "caption": "Build first. ✨\n\nConfucius, Analects 4.14 (translations vary)."
+  }
+ ]
+}
