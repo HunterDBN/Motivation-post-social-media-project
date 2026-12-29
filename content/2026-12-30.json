@@ -1,0 +1,40 @@
+{
+ "posts": [
+  {
+   "theme": "feelings pass",
+   "quotes": [
+    "Let everything happen to you: beauty and terror. Just keep going. No feeling is final.||Rainer Maria Rilke",
+    "Feelings rise, peak, and pass, usually within minutes if you let them.",
+    "Say it plainly: \"This is anxiety. It is not a fact.\"",
+    "Breathe out longer than you breathe in. It signals safety to your body."
+   ],
+   "caption": "No feeling is final. 🌙\n\nRilke, Book of Hours (Barrows & Macy translation; others vary). General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "cost of life",
+   "quotes": [
+    "The cost of a thing is the amount of what I will call life which is required to be exchanged for it.||Henry David Thoreau"
+   ],
+   "caption": "What are you trading your days for? ⏳\n\nThoreau, Walden, ch. 1 (Economy)."
+  },
+  {
+   "theme": "acceptance",
+   "quotes": [
+    "Do not demand that things happen as you wish, but wish that they happen as they do, and you will go on well.||Epictetus",
+    "Resisting what already happened adds a second layer of suffering.",
+    "Ask: what part of this can I actually influence today?",
+    "Do that part. Let the rest be weather."
+   ],
+   "caption": "Start from what is. 🍃\n\nEpictetus, Enchiridion 8 (Long translation; others vary). General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "ability",
+   "quotes": [
+    "Do not be troubled that others do not know you. Be troubled that you may lack ability.||Confucius"
+   ],
+   "caption": "Build the skill. The recognition follows. ✨\n\nConfucius, Analects 1.16 (translations vary)."
+  }
+ ]
+}
