@@ -1,0 +1,40 @@
+{
+ "posts": [
+  {
+   "theme": "views",
+   "quotes": [
+    "Men are disturbed not by things, but by the views which they take of them.||Epictetus",
+    "The mind can rehearse worst cases as if they were already happening.",
+    "Ask: what is actually true right now, in this moment?",
+    "Write down the facts. Leave the story out."
+   ],
+   "caption": "Change the view, change the weight. 🌊\n\nEpictetus, Enchiridion 5 (Long translation; others vary). General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "time",
+   "quotes": [
+    "Putting things off is the biggest waste of life.||Seneca"
+   ],
+   "caption": "One year ends tonight. Start the thing. ⏳\n\nSeneca, Letters to Lucilius 1 (Gummere translation; others vary)."
+  },
+  {
+   "theme": "action",
+   "quotes": [
+    "Waste no more time arguing about what a good man should be. Be one.||Marcus Aurelius",
+    "Clarity comes from action more than from thinking.",
+    "Pick one small thing you can do today.",
+    "Do it before you feel ready."
+   ],
+   "caption": "Be it, don't debate it. 🏔️\n\nMarcus Aurelius, Meditations 10.16 (Long translation; others vary). General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "first step",
+   "quotes": [
+    "A journey of a thousand miles begins beneath one's feet.||Lao Tzu"
+   ],
+   "caption": "Happy New Year's Eve. Just take the first step. 🌅\n\nLao Tzu, Tao Te Ching 64 (translations vary)."
+  }
+ ]
+}
