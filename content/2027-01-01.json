@@ -1,0 +1,40 @@
+{
+ "posts": [
+  {
+   "theme": "fresh start",
+   "quotes": [
+    "Heedfulness is the path to the deathless. Heedlessness is the path to death.||Dhammapada 21",
+    "A new year works best with one clear intention, not ten.",
+    "Choose a habit so small it feels almost too easy.",
+    "Attach it to something you already do every day."
+   ],
+   "caption": "One small intention. Start today. 🌅\n\nDhammapada 21 (Buddharakkhita translation; others vary). General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "careful endings",
+   "quotes": [
+    "Be as careful at the end as at the beginning, and there will be no failure.||Lao Tzu"
+   ],
+   "caption": "Finish as well as you start. 🌿\n\nLao Tzu, Tao Te Ching 64 (translations vary)."
+  },
+  {
+   "theme": "role models",
+   "quotes": [
+    "When you see someone of worth, think of becoming their equal.||Confucius",
+    "We tend to become like the people we spend time around.",
+    "Pick one quality you admire in someone and practise it.",
+    "Copy the habit first. Make it your own later."
+   ],
+   "caption": "Learn from the best people around you. 🏔️\n\nConfucius, Analects 4.17 (translations vary). General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "daily review",
+   "quotes": [
+    "Let us balance life's books each day.||Seneca"
+   ],
+   "caption": "A quiet minute tonight: what went well? 🌙\n\nSeneca, Letters to Lucilius 101 (Gummere translation; others vary)."
+  }
+ ]
+}
