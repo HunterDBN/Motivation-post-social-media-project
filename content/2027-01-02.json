@@ -1,0 +1,41 @@
+{
+ "posts": [
+  {
+   "theme": "self-mastery",
+   "quotes": [
+    "Fletchers straighten arrows; carpenters bend wood; the wise master themselves.||Dhammapada 80",
+    "Self-control is a skill: it grows with small repeated practice.",
+    "Pick one tiny promise to yourself today and keep it.",
+    "Each kept promise rebuilds self-trust."
+   ],
+   "caption": "Master yourself, one small promise at a time. 🏹\n\nDhammapada 80 (Buddharakkhita translation, abridged; others vary). General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "resilience",
+   "quotes": [
+    "Live each season as it passes; breathe the air, drink the drink, taste the fruit.||Henry David Thoreau"
+   ],
+   "caption": "Be where you are. 🍂\n\nThoreau, Journal (abridged)."
+  },
+  {
+   "type": "carousel",
+   "theme": "own path",
+   "quotes": [
+    "Do not waste the rest of your life worrying about other people.||Marcus Aurelius",
+    "Social comparison is automatic, but you choose where to point your attention.",
+    "Unfollow one account that leaves you feeling smaller.",
+    "Put that attention on one thing you can build today."
+   ],
+   "caption": "Eyes on your own path. 🍃\n\nMarcus Aurelius, Meditations 3.4 (Hays translation, abridged). General psychology ideas, not medical advice."
+  },
+  {
+   "type": "single",
+   "theme": "identity",
+   "quotes": [
+    "No man ever steps in the same river twice.||Heraclitus"
+   ],
+   "caption": "You are not who you were yesterday. 🌙\n\nHeraclitus (paraphrased fragment; wording varies by translation)."
+  }
+ ]
+}
